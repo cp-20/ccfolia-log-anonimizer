@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ココフォリア ログ匿名化ツール</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>ココフォリア ログ匿名化</h1>
+      <p class="subtitle">
+        ココフォリアのログからダイスロール以外の情報を削除・匿名化します
+      </p>
+
+      <label for="fileInput" class="label">HTMLファイル</label>
+      <input
+        type="file"
+        id="fileInput"
+        class="file-input"
+        accept=".html,.htm"
+      />
+
+      <label for="anonymizeCharacterName" class="checkbox-label">
+        <input type="checkbox" id="anonymizeCharacterName" />
+        キャラクター名も匿名化する
+      </label>
+
+      <button id="processBtn" class="process-btn" disabled>
+        匿名化して保存
+      </button>
+
+      <p id="errorMessage" class="error-message" hidden></p>
+    </main>
+    <script type="module" src="main.ts"></script>
+  </body>
+</html>
